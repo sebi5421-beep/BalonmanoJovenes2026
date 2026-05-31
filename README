@@ -1,0 +1,115 @@
+Infografía Interactiva: Dinámica y Táctica del Balonmano
+Una PWA Educativa moderna e interactiva sobre el balonmano, desarrollada con HTML5, CSS3 y JavaScript vanilla. Diseñada como herramienta de aprendizaje para estudiantes, entrenadores y aficionados al deporte.
+ Balonmano Interactivo 
+
+ HTML5 
+
+ CSS3 
+
+ JavaScript 
+
+ Bootstrap 
+📋 Índice
+Características
+Estructura del Proyecto
+Módulos de Contenido
+Tecnologías Utilizadas
+Instalación y Uso
+Funcionalidades Interactivas
+Accesibilidad
+Créditos
+✨ Características
+Diseño Moderno Dark Mode con estética glassmorphism y degradados aurora
+Mapa Conceptual 3D en el hero con módulos orbitales animados
+Diagrama de Cancha Interactivo con tooltip de zonas
+Cards con Efecto Tilt 3D y spotlight dinámico
+Quiz de Autoevaluación con retroalimentación instantánea
+Timeline Animado de la historia del balonmano
+Navegación Modular independiente por secciones
+PWA Completa con Service Worker para funcionamiento offline
+Modo Alto Contraste para accesibilidad visual
+Animaciones de Scroll Reveal con efectos escalonados
+Totalmente Responsivo para móvil, tablet y escritorio
+📁 Estructura del Proyecto
+plain
+handball-interactive/
+├── index.html          # Archivo principal (monolítico)
+└── README.md           # Este archivo
+El proyecto está contenido en un único archivo HTML que incluye CSS embebido y JavaScript inline, facilitando su distribución y despliegue sin dependencias externas de build.
+🎯 Módulos de Contenido
+Table
+Módulo	Descripción
+Hub de Conocimiento	Grid tipo Bento con acceso a todos los módulos
+Historia y Evolución	Orígenes desde 2000 a.C. hasta la era moderna
+Reglamento IHF	Reglas fundamentales con acordeón desplegable
+La Cancha	Diagrama SVG interactivo con dimensiones oficiales
+Posiciones	7 roles tácticos con atributos y funciones
+Técnicas de Lanzamiento	Suspensión, Apoyo y Cadera
+El Portero	Rol, estadísticas y características clave
+Estrategias y Tácticas	Ofensivas, defensivas y jugadas clave
+Competiciones	IHF, Champions League, Juegos Olímpicos
+Variantes	Indoor, Beach, Field, Czech Handball
+Gobernanza	Estructura IHF → Local
+Impacto Cultural	Comunidad, desarrollo juvenil e intercambio
+Equipamiento	Uniforme, guantes y protección según IHF
+Autoevaluación	Quiz de 5 preguntas con puntuación
+🛠 Tecnologías Utilizadas
+Table
+Tecnología	Uso
+HTML5	Estructura semántica y accesibilidad
+CSS3	Variables CSS, Grid, Flexbox, animaciones, @property
+JavaScript ES6+	Lógica interactiva, renderizado dinámico
+Bootstrap 5.3	Sistema de grid, componentes y utilidades
+Bootstrap Icons	Iconografía vectorial
+Service Worker	Funcionamiento offline (PWA)
+🚀 Instalación y Uso
+Opción 1: Abrir directamente
+bash
+# Simplemente abre el archivo index.html en tu navegador
+open index.html
+Opción 2: Servidor local
+bash
+# Python 3
+python -m http.server 8000
+
+# Node.js (http-server)
+npx http-server -p 8000
+
+# PHP
+php -S localhost:8000
+Luego visita: http://localhost:8000
+Opción 3: Instalar como PWA
+Abre la aplicación en un navegador compatible (Chrome, Edge, Safari)
+En la barra de direcciones aparecerá el icono de "Instalar"
+La aplicación se instalará como app standalone con acceso offline
+🎮 Funcionalidades Interactivas
+Efecto Spotlight en Cards
+Las tarjetas Bento responden al movimiento del cursor con un degradado radial que sigue la posición del mouse.
+Tilt 3D
+Las cards de posiciones, técnicas y tácticas se inclinan en 3D según la posición del cursor.
+Diagrama de Cancha Interactivo
+Pasa el cursor sobre las zonas del área de 6m para ver información detallada en tooltip.
+Quiz de Autoevaluación
+5 preguntas de opción múltiple
+Retroalimentación visual (correcto/incorrecto)
+Puntuación final con mensaje personalizado
+Botón de reintento
+Botones Magnéticos
+Los botones principales se desplazan sutilmente hacia el cursor al pasar sobre ellos.
+Scroll Reveal
+Los elementos aparecen con animaciones de fade-in al hacer scroll, con delays escalonados.
+♿ Accesibilidad
+Skip Link para navegación por teclado
+Atributos ARIA en elementos interactivos
+Focus Visible con outline de alto contraste
+Modo Alto Contraste toggleable
+Reducción de Movimiento (prefers-reduced-motion)
+Etiquetas semánticas HTML5 (nav, main, section, footer)
+Roles ARIA en acordeones y radio buttons
+📜 Créditos
+Contenido educativo basado en regulaciones de la IHF (International Handball Federation)
+Diseño y desarrollo: Handball Interactive
+Año: 2025
+Idioma: Español
+📄 Licencia
+Este proyecto es de uso educativo. El contenido está destinado para fines de aprendizaje y difusión del deporte del balonmano.
